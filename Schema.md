@@ -33,6 +33,7 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `genre`       | string    | not null, unique      |
+| `movie_id`    | integer   | not null, unique      |
 | `description` | string    | optional              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
