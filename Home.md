@@ -1,1 +1,1 @@
-home
+Welcome to the Webflix Wiki page!
