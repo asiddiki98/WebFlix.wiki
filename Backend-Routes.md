@@ -13,6 +13,6 @@
 * `GET /api/genres` - genres index page
 * `GET /api/genres/:genreId` - filter movies by genre
 ### `watchlist`
-* 'GET /api/:userId/watchlist` - all movies in user watchlist
-* 'POST /api/:userId/watchlist` - add movies to user watchlist
-* 'DELETE /api/:userId/watchlist` - remove movies from user watchlist
+* `GET /api/:userId/watchlist` - all movies in user watchlist
+* `POST /api/:userId/watchlist` - add movies to user watchlist
+* `DELETE /api/:userId/watchlist` - remove movies from user watchlist
