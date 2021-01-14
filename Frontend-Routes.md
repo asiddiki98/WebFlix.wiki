@@ -18,7 +18,7 @@
 + `/genre`
   + `GenreIndex`
     + `GenreIndexItem`
-+ `/genre/genreId`
++ `/genre/:genreId`
   + `GenreIdIndex`
     + `GenreIdIndexItem`
 + `/watchlist`
