@@ -37,6 +37,15 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
+# `seasons`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `series_id`  | integer   | not null, foreign key |
+| `season`     | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
 # `genre`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
