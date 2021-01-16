@@ -22,19 +22,27 @@
 | `director` | string   | not null, unique      |
 `year` | integer | not null
 `duration` | integer | not null 
-| `genre_id`     | integer   | not null, unique      |
+| `genre_id`     | integer   | not null, unique, foreign key     |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
 * index on `title`
 * belongs to `genre`
 
+# `series`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `video_id`   | integer   | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
 # `genre`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `genre`       | string    | not null, unique      |
-| `video_id`    | integer   | not null, unique      |
+| `video_id`    | integer   | not null, unique, foreign key      |
 | `description` | string    | optional              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
@@ -45,8 +53,8 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `video_id`    | integer   | not null              |
-| `user_id`     | integer   | not null              |
+| `video_id`    | integer   | not null, foreign key              |
+| `user_id`     | integer   | not null, foreign key              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
