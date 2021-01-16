@@ -13,19 +13,20 @@
 * index on `username`
 * index on `session_token` unique constraint 
 
-# `movies`
+# `videos`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | `id `          | integer   | not null, primary key |
 | `title`        | string    | not null              |
 | `description`  | string    | not null              |
-| `watchlist_id` | integer   | not null, unique      |
+| `director` | string   | not null, unique      |
+`year` | integer | not null
+`duration` | integer | not null 
 | `genre_id`     | integer   | not null, unique      |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
 * index on `title`
-* belongs to `watchlist`
 * belongs to `genre`
 
 # `genre`
@@ -33,7 +34,7 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `genre`       | string    | not null, unique      |
-| `movie_id`    | integer   | not null, unique      |
+| `video_id`    | integer   | not null, unique      |
 | `description` | string    | optional              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
@@ -44,7 +45,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `movie_id`    | integer   | not null              |
+| `video_id`    | integer   | not null              |
 | `user_id`     | integer   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
