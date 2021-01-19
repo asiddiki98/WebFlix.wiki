@@ -6,9 +6,9 @@
 ### `session`
 * `POST /api/session` - sign in
 * `DELETE /api/session` - sign out
-### `movies`
-* `GET /api/movies` - movies index page
-* `GET /api/movies/:movieId` - movies show page
+### `videos`
+* `GET /api/videos` - movies index page
+* `GET /api/videos/:videoId` - movies show page
 ### `genres`
 * `GET /api/genres` - genres index page
 * `GET /api/genres/:genreId` - filter movies by genre
