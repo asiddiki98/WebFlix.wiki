@@ -9,18 +9,23 @@
 + `/`
   + `splash`
 + `/login`
-  + `SessionForm`
+  + `LoginForm`
 + `/signup`
-  + `SessionForm`
+  + `SignupForm`
 + `/browse`
-  + `MovieIndex`
-    + `MovieIndexItem`
+  + `VideoIndex`
+    + `VideoIndexRow`
+      + `VideoIndexItem`
++ `/video/:videoId`
+  + `VideoShow`
 + `/genre`
   + `GenreIndex`
-    + `GenreIndexItem`
+    + `GenreIndexRow`
+      + `GenreIndexItem`
 + `/genre/:genreId`
   + `GenreIdIndex`
-    + `GenreIdIndexItem`
+    + `GenreIdIndexRow`
+      + `GenreIdIndexItem`
 + `/watchlist`
   + `WatchlistIndex`
     + `WatchlistIndexItem`
