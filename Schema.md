@@ -42,7 +42,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `series_id`  | integer   | not null, foreign key |
-| `season`     | string    | not null              |
+| `seasons`     | integer    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
