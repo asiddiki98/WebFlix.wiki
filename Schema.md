@@ -3,14 +3,12 @@
 |-------------------|-----------|----------------------|
 | `id`              | integer   | not null, primary key|
 | `email`           | string    | not null, unique     |
-| `username`        | string    | not null             |   
 | `password_digest` | string    | not null             |
 | `session_token`   | string    | not null, unique     |
 | `created at`      | datetime  | not null             |
 | `updated at`      | datetime  | not null             |
   
 * index on `email` unique constraint 
-* index on `username`
 * index on `session_token` unique constraint 
 
 # `videos`
