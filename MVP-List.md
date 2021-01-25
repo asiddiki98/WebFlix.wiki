@@ -1,5 +1,5 @@
-### 1. Hosting on Heroku (01/19/2021)
-### 2. Create User Auth (01/21/2021)
+### 1. Hosting on Heroku (01/19/2021) ✅
+### 2. Create User Auth (01/21/2021) ✅
 * user can sign in, sign out and log in. 
 * user has choice of using demo.
 * certain features are not accessible unless signed in.
